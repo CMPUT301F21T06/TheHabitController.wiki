@@ -4,4 +4,5 @@
 - Went over storyboarding and UI mockups
 - Talked through some requirements of the project to get a better idea on what it will look like
 - Planned meeting styles of future meetings (4pm 10/12/2021 meet to go over CRC cards with Sharu)
+- Future Meeting Minutes will be done via Google Docs for collaboration
 
