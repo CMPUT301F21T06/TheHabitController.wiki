@@ -1,4 +1,4 @@
-10/11/2021 Meeting Minutes
+# 10/11/2021 Meeting Minutes
 - Went over what TA mentioned in our first meeting
    - Layout of our GitHub Org, Wiki pages, Projects, assigning stories as Issues
 - Went over storyboarding and UI mockups for Project Part 2 deadline
