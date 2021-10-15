@@ -114,15 +114,26 @@ Community Activity
 
 Add Habit Activity
 
+***
+
 View Habit Activity
+
+***
 
 Edit Habit Activity
 
+***
+
 Add habit Event Activity
+
+***
 
 Find User Activity
 
+***
+
 User
 
-UserListAdapter
+***
 
+UserListAdapter
