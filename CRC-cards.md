@@ -64,7 +64,7 @@
 
 ***
 
-Community Activity
+**Name:** Community Activity
 
 **Responsibilities:**
 - Holds a listview of all users using the app
@@ -112,28 +112,28 @@ Community Activity
 
 ***
 
-Add Habit Activity
+**Name:** Add Habit Activity
 
 ***
 
-View Habit Activity
+**Name:** View Habit Activity
 
 ***
 
-Edit Habit Activity
+**Name:** Edit Habit Activity
 
 ***
 
-Add habit Event Activity
+**Name:** Add habit Event Activity
 
 ***
 
-Find User Activity
+**Name:** Find User Activity
 
 ***
 
-User
+**Name:** User
 
 ***
 
-UserListAdapter
+**Name:** UserListAdapter
