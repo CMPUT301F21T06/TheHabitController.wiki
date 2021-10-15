@@ -65,12 +65,15 @@
 ***
 
 Community Activity
+
 **Responsibilities:**
 - Holds a listview of all users using the app
 - allows for current user to follow another user's habits
+
 **Collaborators:**
 - User and UserListAdapter; for viewing and being able to select certain users on the list and also the ability to follow their habits
 
+***
 
 **Name:** User Notification Fragment Activity
 
