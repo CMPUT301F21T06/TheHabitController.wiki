@@ -1,22 +1,51 @@
 ## Main Activity
-### Tab: Today \[[SVG](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/main_today/main_today.svg)\]
+
+### Tab: Today
 ![](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/main_today/main_today.png)
-### Tab: Event \[[SVG](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/main_event/main_event.svg)\]
+
+\[[SVG](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/main_today/main_today.svg)\]
+
+
+### Tab: Event
 ![](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/main_event/main_event.png)
-### Tab: Habit \[[SVG](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/main_habit/main_habit.svg)\]
+
+\[[SVG](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/main_event/main_event.svg)\]
+
+
+### Tab: Habit
 ![](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/main_habit/main_habit.png)
-### Tab: Community \[[SVG](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/main_community/main_community.svg)\]
+
+\[[SVG](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/main_habit/main_habit.svg)\]
+
+
+### Tab: Community
 ![](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/main_community/main_community.png)
-### Notification \[[SVG](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/main_notification/main_notification.svg)\]
+
+\[[SVG](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/main_community/main_community.svg)\]
+
+
+### Notification
 ![](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/main_notification/main_notification.png)
 
+\[[SVG](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/main_notification/main_notification.svg)\]
+
+
 ## Habit
-### Add Habit \[[SVG](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/add_habit/add_habit.svg)\]
+### Add Habit
 ![](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/add_habit/add_habit.png)
-### View Habit \[[SVG](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/view_habit/view_habit.svg)\]
+
+\[[SVG](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/add_habit/add_habit.svg)\]
+
+
+### View Habit
 ![](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/view_habit/view_habit.png)
-### Edit Habit \[[SVG](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/edit_habit/edit_habit.svg)\]
+
+\[[SVG](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/view_habit/view_habit.svg)\]
+
+
+### Edit Habit
 ![](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/edit_habit/edit_habit.png)
+
 
 ## Habit Event
 ### Add Habit Event \[[SVG](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/add_habit_event/add_habit_event.svg)\]
