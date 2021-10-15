@@ -120,17 +120,22 @@
 - To add the start date of the habit 
 
 **Collaborators:**
--
+- Habit; creates a new instance of a habit
+- HabitListAdapter; adds the habit to this adapter so it can show up on the ListView
+- Habit Activity; the parent page activity
 
 ***
 
 **Name:** View Habit Activity
 
 **Responsibilities:**
-- To view the days of the month with green or red mood with the reason
+- To view details of the habit such as its title and reason
+- There is also an indicator that we're able to view days we did the habit and days we did not
 
 **Collaborators:**
--
+- Habit
+- HabitListAdapter
+- Habit Activity; the parent page activity
 
 ***
 
@@ -142,33 +147,56 @@
 - To edit the start date of the habit 
 
 **Collaborators:**
--
+- HabitListAdapter
+- Habit Activity; the parent page activity
 
 ***
 
-**Name:** Add habit Event Activity
+**Name:** Add Habit Event Activity
 
 **Responsibilities:**
-- To add the habit
-- To add the comment for the joke
-- To add the location of the event
-- To add the relevant photograph which is optional 
+- Links a habit to the habit event
+- Has option to attach a location to the event
+- Has option to attach/take a picture for the event
 
 **Collaborators:**
--
+- HabitEvent
+- HabitEventListAdapter
+- Habit Event Activity
 
 ***
 
 **Name:** Find User Activity
 
-- 
+**Responsibilities:**
+- Allows the search for other users using the application
+- Has a way to search for users in the list
+- Has a way for you to request to follow a user's habits
+
+**Collaborators:**
+- User
+- UserListAdapter
 
 ***
 
 **Name:** User
 
-- To find the Users who are registered in this app and to make edits if necessary.
+**Responsibilities:**
+- Essentially an interface for requesting to following other user's habits
+- contains information about a user's habits
+
+**Collaborators:**
+- Habit
+- Find User Activity
+- UserListAdapter
 
 ***
 
 **Name:** UserListAdapter
+
+**Responsibilities:**
+- Allows for Users to be seen in a ListView of the Find User Activity
+
+**Collaborators:**
+- User
+- Find User Activity
