@@ -115,7 +115,9 @@
 **Name:** Add Habit Activity
 
 **Responsibilities:**
--
+- To add the habit
+- To add the reason for the joke
+- To add the start date of the habit 
 
 **Collaborators:**
 -
@@ -125,7 +127,7 @@
 **Name:** View Habit Activity
 
 **Responsibilities:**
--
+- To view the days of the month with green or red mood with the reason
 
 **Collaborators:**
 -
@@ -135,7 +137,9 @@
 **Name:** Edit Habit Activity
 
 **Responsibilities:**
--
+- To edit the habit
+- To edit the reason for the joke
+- To edit the start date of the habit 
 
 **Collaborators:**
 -
@@ -144,13 +148,26 @@
 
 **Name:** Add habit Event Activity
 
+**Responsibilities:**
+- To add the habit
+- To add the comment for the joke
+- To add the location of the event
+- To add the relevant photograph which is optional 
+
+**Collaborators:**
+-
+
 ***
 
 **Name:** Find User Activity
 
+- 
+
 ***
 
 **Name:** User
+
+- To find the Users who are registered in this app and to make edits if necessary.
 
 ***
 
