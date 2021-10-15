@@ -10,7 +10,7 @@ Habit Activity
 
 Community Activity
 
-User Fragment Activity
+User Notification Fragment Activity
 
 Add Habit Activity
 
