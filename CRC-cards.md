@@ -114,13 +114,31 @@
 
 **Name:** Add Habit Activity
 
+**Responsibilities:**
+-
+
+**Collaborators:**
+-
+
 ***
 
 **Name:** View Habit Activity
 
+**Responsibilities:**
+-
+
+**Collaborators:**
+-
+
 ***
 
 **Name:** Edit Habit Activity
+
+**Responsibilities:**
+-
+
+**Collaborators:**
+-
 
 ***
 
