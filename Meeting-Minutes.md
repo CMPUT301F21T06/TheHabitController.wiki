@@ -13,4 +13,4 @@
  - Create document UML after classes are done
  - Use issues for doing your tasks so they can be tracked
  - Always branch from master if you're making changes, DO NOT DIRECTLY MAKE CHANGES INTO MASTER
-  - This ensures good code-revisioning and we can revert any changes that break the app
+   - This ensures good code-revisioning and we can revert any changes that break the app
