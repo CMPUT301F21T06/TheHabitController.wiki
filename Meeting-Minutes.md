@@ -16,9 +16,9 @@
    - This ensures good code-revisioning and we can revert any changes that break the app
 
 # 10/25/2021 Meeting Minutes
-- Went over game plan for completing the UML by Thursday
- - Meeting after classes (Mainul, Sharu, Steven) to do UML for TA revisions
-- Discussed getting initial page for app so we have something for the lab Thursday
-- Project requirement changes weren't announced yet, so we'll figure out that step later
-- Going through backlog to assign issues now 
- - Everyone was assigned some initial work to get project going
+> - Went over game plan for completing the UML by Thursday
+*  - Meeting after classes (Mainul, Sharu, Steven) to do UML for TA revisions
+* - Discussed getting initial page for app so we have something for the lab Thursday
+* - Project requirement changes weren't announced yet, so we'll figure out that step later
+* - Going through backlog to assign issues now 
+* - Everyone was assigned some initial work to get project going
