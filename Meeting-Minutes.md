@@ -20,4 +20,5 @@
  - Meeting after classes (Mainul, Sharu, Steven) to do UML for TA revisions
 - Discussed getting initial page for app so we have something for the lab Thursday
 - Project requirement changes weren't announced yet, so we'll figure out that step later
-- Going through backlog to assign issues now
+- Going through backlog to assign issues now 
+ - Everyone was assigned some initial work to get project going
