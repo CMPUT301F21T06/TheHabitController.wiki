@@ -1,3 +1,1 @@
-![](https://github.com/CMPUT301F21T06/TheHabitController/raw/main/export/doc/CMPUT%20301%20UML.png)
-
-github.com/marcus65001/C301_UI_Mockup/raw/main/export/main_today/main_today.png
+![](https://github.com/CMPUT301F21T06/TheHabitController/blob/master/doc/CMPUT%20301%20UML.png)
