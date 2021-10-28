@@ -1,3 +1,3 @@
 ![](https://github.com/CMPUT301F21T06/TheHabitController/blob/master/doc/CMPUT%20301%20UML.png)
 
-[link to Lucidchart](https://lucid.app/lucidchart/79f35af4-5f7f-4f06-b4e1-93d4409ee05a/edit?existing=1&token=584e9765e31ab58cbe5d446587d0c7f6a69bf5d9-eml%3Dsyjiao%2540ualberta.ca%26ts%3D1635454985%26uid%3D165036329&docId=79f35af4-5f7f-4f06-b4e1-93d4409ee05a&shared=true&invitationId=inv_20dfade9-706c-4441-9e3e-6e2ca2bdadcf&page=0_0#)
+[link to Lucidchart](https://lucid.app/lucidchart/79f35af4-5f7f-4f06-b4e1-93d4409ee05a/edit?viewport_loc=-2050%2C-2192%2C4077%2C2021%2C0_0&invitationId=inv_20dfade9-706c-4441-9e3e-6e2ca2bdadcf)
