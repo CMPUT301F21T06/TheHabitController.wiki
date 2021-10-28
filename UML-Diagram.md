@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F21T06/TheHabitController/blob/master/doc/CMPUT%20301%20UML.pdf)
+[[https://github.com/CMPUT301F21T06/TheHabitController/blob/master/doc/CMPUT%20301%20UML.pdf]]
