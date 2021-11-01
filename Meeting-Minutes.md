@@ -24,4 +24,5 @@
   - Everyone was assigned some initial work to get project going
 
 # 11/01/2021 Meeting Minutes
-- 
+- Went over project part 3 requirements
+   - UML is handled 
