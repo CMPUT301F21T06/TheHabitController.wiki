@@ -27,6 +27,7 @@
 - Went over project part 3 requirements
 - Tried to look over the source code for the main page -> need to iron out a bug 
 - Planned to meet at 3:30pm Thursday (10/04/2021) before lab session to get everything together
+
 User stories planned to be done by next meeting:
    - [Main Interface](https://github.com/CMPUT301F21T06/TheHabitController/issues/12)
    - [Habit Class](https://github.com/CMPUT301F21T06/TheHabitController/issues/8)
