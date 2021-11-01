@@ -22,3 +22,6 @@
 - Project requirement changes weren't announced yet, so we'll figure out that step later
 - Going through backlog to assign issues now 
   - Everyone was assigned some initial work to get project going
+
+# 11/01/2021 Meeting Minutes
+- 
