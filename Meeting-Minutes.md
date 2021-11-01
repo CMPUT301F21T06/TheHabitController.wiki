@@ -25,4 +25,10 @@
 
 # 11/01/2021 Meeting Minutes
 - Went over project part 3 requirements
-   - UML is handled 
+- Tried to look over the source code for the main page -> need to iron out a bug 
+User stories planned to be done by next meeting:
+   - [Main Interface](https://github.com/CMPUT301F21T06/TheHabitController/issues/12)
+   - [Habit Class](https://github.com/CMPUT301F21T06/TheHabitController/issues/8)
+   - [Habit Notifications](https://github.com/CMPUT301F21T06/TheHabitController/issues/11)
+   - [Habit Events](https://github.com/CMPUT301F21T06/TheHabitController/issues/9)
+   - [UML](https://github.com/CMPUT301F21T06/TheHabitController/issues/7)
