@@ -25,7 +25,8 @@
 
 # 11/01/2021 Meeting Minutes
 - Went over project part 3 requirements
-- Tried to look over the source code for the main page -> need to iron out a bug 
+   - Everyone's code should come with testcases and Javadoc descriptions
+- Tried to look over the source code for the main page -> need to iron out a bug
 - Planned to meet at 3:30pm Thursday (10/04/2021) before lab session to get everything together
 
 User stories planned to be done by next meeting:
