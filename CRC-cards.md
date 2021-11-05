@@ -86,43 +86,23 @@
 |Has option to attach a location to the event|HabitEventListAdapter|
 |Has option to attach/take a picture for the event|Habit Event Activity|
 
-| Add Habit Event Fragment Activity ||
+| Find User Activity ||
 | --- | --- |
 |**Responsibilities**|**Collaborators**|
-|||
+|Allows the search for other users using the application|User|
+|Has a way to search for users in the list|UserListAdapter|
+|Has a way for you to request to follow a user's habits||
 
+| User ||
+| --- | --- |
+|**Responsibilities**|**Collaborators**|
+|Holds user's name, email, and id|Habit|
+||Find User Activity|
+||UserListAdapter|
+||MainActivity|
 
-**Name:** Find User Activity
-
-**Responsibilities:**
-- Allows the search for other users using the application
-- Has a way to search for users in the list
-- Has a way for you to request to follow a user's habits
-
-**Collaborators:**
-- User
-- UserListAdapter
-
-***
-
-**Name:** User
-
-**Responsibilities:**
-- Essentially an interface for requesting to following other user's habits
-- contains information about a user's habits
-
-**Collaborators:**
-- Habit
-- Find User Activity
-- UserListAdapter
-
-***
-
-**Name:** UserListAdapter
-
-**Responsibilities:**
-- Allows for Users to be seen in a ListView of the Find User Activity
-
-**Collaborators:**
-- User
-- Find User Activity
+| UserListAdapter ||
+| --- | --- |
+|**Responsibilities**|**Collaborators**|
+|Allows for Users to be seen in a ListView of the Find User Activity|User|
+||Find User Activity|
