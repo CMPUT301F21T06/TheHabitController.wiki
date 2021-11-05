@@ -28,8 +28,8 @@
 ## Habit
 ### Add Habit \[[SVG](https://github.com/TylerMah/CMPUT_301_Project/blob/main/CMPUT%20301%20Project%20Part%203%20UI/habit%20add.png)\]
 ![](https://github.com/TylerMah/CMPUT_301_Project/blob/main/CMPUT%20301%20Project%20Part%203%20UI/habit%20add.png)
-### View Habit \[[SVG](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/view_habit/view_habit.svg)\]
-![](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/view_habit/view_habit.png)
+### View Habit \[[SVG](https://github.com/TylerMah/CMPUT_301_Project/blob/main/CMPUT%20301%20Project%20Part%203%20UI/habit%20view.png)\]
+![](https://github.com/TylerMah/CMPUT_301_Project/blob/main/CMPUT%20301%20Project%20Part%203%20UI/habit%20view.png)
 ### Edit Habit \[[SVG](https://github.com/TylerMah/CMPUT_301_Project/blob/main/CMPUT%20301%20Project%20Part%203%20UI/habit%20edit.png)\]
 ![](https://github.com/TylerMah/CMPUT_301_Project/blob/main/CMPUT%20301%20Project%20Part%203%20UI/habit%20edit.png)
 ### Date Select \[[SVG](https://github.com/TylerMah/CMPUT_301_Project/blob/main/CMPUT%20301%20Project%20Part%203%20UI/habit%20date.png)\]
