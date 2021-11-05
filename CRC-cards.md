@@ -112,3 +112,24 @@
 |**Responsibilities**|**Collaborators**|
 |For usage in order to show the calendar fragment for selecting dates|Add and Edit Habit Fragment Activity|
 ||Add and Edit Habit Event Fragment Activity|
+
+|UserToHabitsController||
+| --- | --- |
+|**Responsibilities**|**Collaborators**|
+|Controller class for assigning habits to a user or the current user on the application|User class|
+|Has functionalities to also update the Firestore DB|Habits class|
+
+|HabitEventsToHabitsController||
+| --- | --- |
+|**Responsibilities**|**Collaborators**|
+|Controller class for handling assigning habits to habit events |Habits class|
+|There is Firebase functionalities|Habit Events class|
+|Also requires functionality to handle deletion of habits to propogate to deletion of associated habit events||
+
+|UserFollowUserController||
+| --- | --- |
+|**Responsibilities**|**Collaborators**|
+|Allows the following of a user to another user on the community page|User Notification Fragment Activity|
+|Will only allow for the following of Users public habits|Habits class|
+|Must coordinate with notifications to allow users to allow the follow|User class|
+
