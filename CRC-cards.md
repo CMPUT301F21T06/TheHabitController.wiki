@@ -106,3 +106,9 @@
 |**Responsibilities**|**Collaborators**|
 |Allows for Users to be seen in a ListView of the Find User Activity|User|
 ||Find User Activity|
+
+|DatePicker||
+| --- | --- |
+|**Responsibilities**|**Collaborators**|
+|For usage in order to show the calendar fragment for selecting dates|Add and Edit Habit Fragment Activity|
+||Add and Edit Habit Event Fragment Activity|
