@@ -2,4 +2,4 @@
 
 [link to Lucidchart](https://lucid.app/lucidchart/3af25810-6371-4c9c-980a-a4bca96b7a7e/edit?viewport_loc=-2861%2C-2751%2C6157%2C2956%2C0_0&invitationId=inv_8e390c8e-6f5c-4ce0-a003-b036753d7774)
 
-For better viewing, right-click the PNG and click "Open in a new Tab" 
+**For better viewing, right-click the PNG and click "Open image in new Tab".**
