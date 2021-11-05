@@ -1,5 +1,6 @@
 ## Storyboard
-[Storyboard file](https://github.com/TylerMah/CMPUT_301_Project/blob/main/CMPUT%20301%20Project%20Part%202%20-%20Storyboard.pdf)
+[Storyboard file for part 3](https://github.com/TylerMah/CMPUT_301_Project/blob/main/CMPUT%20301%20Project%20Part%203%20-%20Storyboard.pdf)
+[Storyboard file for part 2](https://github.com/TylerMah/CMPUT_301_Project/blob/main/CMPUT%20301%20Project%20Part%202%20-%20Storyboard.pdf)
 
 ## Main Activity
 ### Tab: Today \[[SVG](https://github.com/marcus65001/C301_UI_Mockup/raw/main/export/main_today/main_today.svg)\]
