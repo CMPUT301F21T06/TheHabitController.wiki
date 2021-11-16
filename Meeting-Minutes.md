@@ -35,3 +35,6 @@ User stories planned to be done by next meeting:
    - [Habit Notifications](https://github.com/CMPUT301F21T06/TheHabitController/issues/11)
    - [Habit Events](https://github.com/CMPUT301F21T06/TheHabitController/issues/9)
    - [UML](https://github.com/CMPUT301F21T06/TheHabitController/issues/7)
+
+# 11/15/2021 Meeting Minutes
+- 
