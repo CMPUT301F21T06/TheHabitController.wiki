@@ -36,7 +36,7 @@ User stories planned to be done by next meeting:
    - [Habit Events](https://github.com/CMPUT301F21T06/TheHabitController/issues/9)
    - [UML](https://github.com/CMPUT301F21T06/TheHabitController/issues/7)
 
-# 11/10/2021 Meeting Minutes
+# 11/08/2021 Meeting Minutes
 - READING WEEK; NO MEETING
 
 # 11/15/2021 Meeting Minutes
