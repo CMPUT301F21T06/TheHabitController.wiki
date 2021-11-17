@@ -37,4 +37,11 @@ User stories planned to be done by next meeting:
    - [UML](https://github.com/CMPUT301F21T06/TheHabitController/issues/7)
 
 # 11/15/2021 Meeting Minutes
-- 
+- Went over project part 4, aligning tasks to be done by then
+- Planned another meeting on Tuesday (11/16) where we help Sharu and work on our parts
+
+User stories planned to be done by next meeting:
+- [Habit Daily Activities](https://github.com/CMPUT301F21T06/TheHabitController/issues/27)
+- [Adding Habit Visual](https://github.com/CMPUT301F21T06/TheHabitController/issues/53)
+- [Following and viewing other users](https://github.com/CMPUT301F21T06/TheHabitController/issues/10)
+- [Finishing the Habit Events](https://github.com/CMPUT301F21T06/TheHabitController/issues/9)
