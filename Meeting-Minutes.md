@@ -48,3 +48,10 @@ User stories planned to be done by next meeting:
 - [Adding Habit Visual](https://github.com/CMPUT301F21T06/TheHabitController/issues/53)
 - [Following and viewing other users](https://github.com/CMPUT301F21T06/TheHabitController/issues/10)
 - [Finishing the Habit Events](https://github.com/CMPUT301F21T06/TheHabitController/issues/9)
+
+# 11/22/2021 Meeting Minutes
+- Went over project part 4, and marks from part 3
+- 
+
+User stories planned to be done by next meeting:
+- All remaining stories
