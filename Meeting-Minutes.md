@@ -51,7 +51,8 @@ User stories planned to be done by next meeting:
 
 # 11/22/2021 Meeting Minutes
 - Went over project part 4, and marks from part 3
-- 
+- Planned out some meetings to go other and work on the project together (Thurs 11/24)
+- Planned time for practicing the demo for final part (Mon 11/29)
 
 User stories planned to be done by next meeting:
-- All remaining stories
+- All remaining stories in the backlog
